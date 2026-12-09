@@ -966,7 +966,7 @@ export function MlpReadout() {
   const y = lin(-8, 36, bottom, top)
   return (
     <PsdFigure
-      headline="Freezing the MLPs after L18 undoes the gain; freezing attention barely matters."
+      headline="Freezing the MLPs after L18 undoes the gain, while freezing attention barely matters."
       legend={[
         { kind: "zs", label: "Attention frozen" },
         { kind: "slate", label: "MLP frozen" },
