@@ -4,6 +4,15 @@ import Link from "next/link"
 export default function Projects() {
   const projects = [
     {
+      id: "platonic-self-refinement",
+      title: "Platonic Self-Refinement",
+      date: "December 2026",
+      image: "/optimized/thumbnails/platonic-self-refinement.webp",
+      alt: "Watercolor illustration of a small robot looking at its reflection in a mirror",
+      preview:
+        "Most of the factual-recall gain from three in-context examples can be distilled into one rigid rotation, fit with a single SVD and patched into one hidden layer of the same model at 0-shot.",
+    },
+    {
       id: "48-hour-cancer-binder",
       title: "The 48-Hour Cancer Binder",
       date: "May 2026",
