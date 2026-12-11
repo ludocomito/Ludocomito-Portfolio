@@ -19,7 +19,7 @@ import { LayerReadoutFigure } from "./layer-readout"
 import { TransformsFigure } from "./transforms"
 
 const toc = [
-  { id: "introduction", title: "From multiple models to the same model" },
+  { id: "introduction", title: "Background" },
   { id: "platos-key", title: "Plato's Key and multi-view nuisance", depth: 3 as const },
   { id: "dropping-the-second-model", title: "Dropping the second model", depth: 3 as const },
   { id: "methods", title: "Methods" },
@@ -35,7 +35,7 @@ export default function PlatonicSelfRefinement() {
       subtitle="What do in-context learning and a rotation have in common?"
       hero={{
         src: "/optimized/thumbnails/platonic-self-refinement.webp",
-        alt: "Watercolor illustration of a small robot looking at its reflection in a mirror",
+        alt: "Watercolor illustration of two lightbulb characters facing each other, one glowing and tangled in wire, the other dim and calm",
         width: 1024,
         height: 1024,
       }}
@@ -76,7 +76,7 @@ export default function PlatonicSelfRefinement() {
 
       <OverallImprovement />
 
-      <h2 id="introduction">From multiple models to the same model</h2>
+      <h2 id="introduction">Background</h2>
 
       <h3 id="platos-key">Plato's Key and multi-view nuisance</h3>
       <p>
@@ -312,7 +312,7 @@ export default function PlatonicSelfRefinement() {
         the heavier lifting.
       </p>
 
-      <h3 id="qualitative">How do predictions look like?</h3>
+      <h3 id="qualitative">What do predictions look like?</h3>
       <p>Looking at actual greedy continuations on Qwen (L18, unseen relations) shows what the rotation fixes:</p>
 
       <Examples />
