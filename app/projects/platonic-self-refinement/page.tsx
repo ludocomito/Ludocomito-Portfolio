@@ -35,7 +35,7 @@ export default function PlatonicSelfRefinement() {
       subtitle="What do in-context learning and a rotation have in common?"
       hero={{
         src: "/optimized/thumbnails/platonic-self-refinement.webp",
-        alt: "Watercolor illustration of a small robot looking at its reflection in a mirror",
+        alt: "Watercolor illustration of two lightbulb characters facing each other, one glowing and tangled in wire, the other dim and calm",
         width: 1024,
         height: 1024,
       }}
