@@ -1,6 +1,8 @@
 import Image from "next/image"
 import Link from "next/link"
 import HomeVideo from "@/components/HomeVideo"
+import SocialIcons from "@/components/SocialIcons"
+import SiteFooter from "@/components/SiteFooter"
 
 export default function Home() {
   return (
@@ -31,15 +33,16 @@ export default function Home() {
       {/* Main Content */}
       <main className="px-6 md:px-16 lg:px-32 py-8 md:py-12 mx-4 md:mx-20">
         {/* Hero Section */}
-        <div className="text-center mb-12 md:mb-20">
+        <div className="text-center mb-10 md:mb-16">
           {/* Home Video */}
           <HomeVideo />
           <p className="text-xl md:text-2xl lg:text-3xl text-gray-700 mb-8 md:mb-12 leading-relaxed">
-            Ludovico Comito - AI Student
+            Ludovico Comito - AI x Science
           </p>
           <p className="text-base md:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Exploring the intersection of artificial intelligence and science, with a focus on healthcare and biotech applications. 
           </p>
+          <SocialIcons className="mt-10 md:mt-16" />
         </div>
 
 
@@ -119,16 +122,7 @@ export default function Home() {
       </main>
 
       {/* Footer */}
-      <footer className="text-center py-8 md:py-12 mt-12 md:mt-20">
-        <div className="flex justify-center gap-8">
-          <Link href="https://www.linkedin.com/in/ludovico-comito/" className="text-lg hover:opacity-70 transition-opacity">
-            linkedin
-          </Link>
-          <Link href="https://x.com/ludocomito" className="text-lg hover:opacity-70 transition-opacity">
-            X
-          </Link>
-        </div>
-      </footer>
+      <SiteFooter showSocial={false} />
     </div>
   )
 }
