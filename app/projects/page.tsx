@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import SiteFooter from "@/components/SiteFooter"
 
 export default function Projects() {
   const projects = [
@@ -166,19 +167,7 @@ export default function Projects() {
       </main>
 
       {/* Footer */}
-      <footer className="text-center py-8 md:py-12 mt-8 md:mt-16">
-        <div className="flex justify-center gap-8">
-          <Link href="https://www.linkedin.com/in/ludovico-comito/" className="text-lg hover:opacity-70 transition-opacity">
-            LinkedIn
-          </Link>
-          <Link href="https://x.com/ludocomito" className="text-lg hover:opacity-70 transition-opacity">
-            X
-          </Link>
-          <Link href="https://github.com/ludocomito" className="text-lg hover:opacity-70 transition-opacity">
-            GitHub
-          </Link>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   )
 }

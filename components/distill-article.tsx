@@ -2,6 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import type { ReactNode } from "react"
 import { ExternalLink, Github, ScrollText } from "lucide-react"
+import SiteFooter from "@/components/SiteFooter"
 
 type ArticleAuthor = {
   name: string
@@ -66,15 +67,6 @@ function SiteHeader() {
         </Link>
       </nav>
     </header>
-  )
-}
-
-function SiteFooter() {
-  return (
-    <footer className="site-footer">
-      <Link href="https://www.linkedin.com/in/ludovico-comito/">linkedin</Link>
-      <Link href="https://x.com/ludocomito">X</Link>
-    </footer>
   )
 }
 
