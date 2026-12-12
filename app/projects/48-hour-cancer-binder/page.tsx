@@ -1,4 +1,13 @@
 import { ArticleFigure, DistillArticle } from "@/components/distill-article"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "48-hour-cancer-binder",
+  title: "The 48-Hour Cancer Binder",
+  description: "A hackathon field note on designing an FGFR2-selective protein binder, from target biology and hotspot selection to BoltzGen generation and off-target scoring.",
+  image: "/og/cancer-binder.jpg",
+  imageAlt: "Watercolor illustration of a binder interacting with a target protein",
+})
 
 const optimizedBase = "/optimized/cancer-binder"
 

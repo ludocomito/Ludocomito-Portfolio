@@ -1,4 +1,13 @@
 import { ArticleVideo, DistillArticle } from "@/components/distill-article"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "postino",
+  title: "POSTino: a mobile robot for delivery pickup",
+  description: "A mobile delivery robot inspired by RoboCup@Home Education, designed to follow an operator and support contactless delivery pickup.",
+  image: "/og/postino.jpg",
+  imageAlt: "Watercolor illustration for the POSTino delivery robot project",
+})
 
 const toc = [{ id: "robot-in-action", title: "Robot in action" }]
 

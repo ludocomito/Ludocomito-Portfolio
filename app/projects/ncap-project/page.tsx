@@ -1,6 +1,15 @@
 import Latex from "react-latex-next"
 
 import { ArticleFigure, ArticleVideo, DistillArticle } from "@/components/distill-article"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "ncap-project",
+  title: "Exploring Neuroplasticity in Bio-Inspired Neural Networks",
+  description: "A Neuromatch Academy project testing whether NCAP-style neural controllers can recover from sensor deprivation in continuous-control environments.",
+  image: "/og/ncap.jpg",
+  imageAlt: "Watercolor illustration for the bio-inspired neural networks project",
+})
 
 const toc = [
   { id: "background", title: "Background" },

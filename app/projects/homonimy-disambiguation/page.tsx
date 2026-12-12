@@ -1,4 +1,13 @@
 import { ArticleFigure, DistillArticle } from "@/components/distill-article"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "homonimy-disambiguation",
+  title: "Homonymy disambiguation using DeBERTa",
+  description: "A coarse-grained word sense disambiguation system that uses DeBERTa embeddings, target-word pooling, and candidate-sense masking to classify ambiguous words in context.",
+  image: "/og/homonymy.jpg",
+  imageAlt: "Watercolor illustration for the homonymy disambiguation project",
+})
 
 const toc = [
   { id: "proposed-architecture", title: "Proposed architecture" },
