@@ -3,7 +3,24 @@ import Link from "next/link"
 import SiteFooter from "@/components/SiteFooter"
 
 export default function Projects() {
-  const projects = [
+  const projects: {
+    id: string
+    title: string
+    date: string
+    image: string
+    alt: string
+    preview: string
+    externalUrl?: string
+  }[] = [
+    {
+      id: "bio-halo",
+      title: "Bio-Halo: improving Gemma 4’s capabilities in biology",
+      date: "December 2026",
+      image: "/optimized/thumbnails/bio-halo.webp",
+      alt: "Watercolor illustration of a bespectacled scientist in a lab coat holding a glowing DNA helix rising from a flask",
+      preview: "Improving Gemma 4’s capabilities in biology.",
+      externalUrl: "https://huggingface.co/spaces/hackhalogemmabio/bio-halo",
+    },
     {
       id: "platonic-self-refinement",
       title: "Platonic Self-Refinement",
@@ -132,7 +149,11 @@ export default function Projects() {
         <div className="max-w-full md:max-w-2xl mx-auto space-y-8 md:space-y-16">
           {projects.map((project, index) => (
             <div key={project.id}>
-              <Link href={`/blog/${project.id}`} className="block group relative">
+              <Link
+                href={project.externalUrl ?? `/blog/${project.id}`}
+                {...(project.externalUrl ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                className="block group relative"
+              >
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 items-center transition-all duration-300 ease-out md:group-hover:-translate-y-1 md:group-hover:shadow-lg md:group-hover:shadow-gray-200/50 p-4 -m-4 rounded-lg">
                   {/* Project Image */}
                   <div className="md:col-span-1 flex justify-center md:justify-start">

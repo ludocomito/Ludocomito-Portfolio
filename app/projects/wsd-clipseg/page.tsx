@@ -1,4 +1,13 @@
 import { ArticleFigure, DistillArticle } from "@/components/distill-article"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "wsd-clipseg",
+  title: "Visual WSD using CLIPSeg",
+  description: "A multimodal word sense disambiguation project that compares CLIP and CLIPSeg for choosing the candidate image that best matches an ambiguous word in context.",
+  image: "/og/wsd.jpg",
+  imageAlt: "Watercolor illustration for the visual word sense disambiguation project",
+})
 
 const toc = [
   { id: "the-project", title: "The project" },

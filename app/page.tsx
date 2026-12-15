@@ -53,6 +53,29 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
             {/* Featured Project 1 */}
+            <Link
+              href="https://huggingface.co/spaces/hackhalogemmabio/bio-halo"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block"
+            >
+              <div className="transition-all duration-300 ease-out md:group-hover:-translate-y-1 md:group-hover:shadow-lg md:group-hover:shadow-gray-200/50 p-4 -m-4 rounded-lg text-center lg:text-left">
+                <div className="mb-4 flex justify-center lg:justify-start">
+                  <Image
+                    src="/optimized/thumbnails/bio-halo.webp"
+                    alt="Watercolor illustration of a bespectacled scientist in a lab coat holding a glowing DNA helix rising from a flask"
+                    width={300}
+                    height={300}
+                    className="w-3/4 md:w-4/5 lg:w-full h-auto transition-transform duration-300 ease-out md:group-hover:scale-105"
+                  />
+                </div>
+                <h3 className="text-xl md:text-2xl font-normal mb-2 transition-colors duration-300 md:group-hover:text-red-700">
+                  Bio-Halo: improving Gemma 4’s capabilities in biology
+                </h3>
+              </div>
+            </Link>
+
+            {/* Featured Project 2 */}
             <Link href="/blog/48-hour-cancer-binder" className="group block">
               <div className="transition-all duration-300 ease-out md:group-hover:-translate-y-1 md:group-hover:shadow-lg md:group-hover:shadow-gray-200/50 p-4 -m-4 rounded-lg text-center lg:text-left">
                 <div className="mb-4 flex justify-center lg:justify-start">
@@ -71,7 +94,7 @@ export default function Home() {
               </div>
             </Link>
 
-            {/* Featured Project 2 */}
+            {/* Featured Project 3 */}
             <Link href="/blog/anatomy-of-boltzgen" className="group block">
               <div className="transition-all duration-300 ease-out md:group-hover:-translate-y-1 md:group-hover:shadow-lg md:group-hover:shadow-gray-200/50 p-4 -m-4 rounded-lg text-center lg:text-left">
                 <div className="mb-4 flex justify-center lg:justify-start">
@@ -86,25 +109,6 @@ export default function Home() {
                 <h3 className="text-xl md:text-2xl font-normal mb-2 transition-colors duration-300 md:group-hover:text-red-700">
                   Anatomy of BoltzGen
                 </h3>
-              </div>
-            </Link>
-
-            {/* Featured Project 3 */}
-            <Link href="/blog/pnmlr" className="group block">
-              <div className="transition-all duration-300 ease-out md:group-hover:-translate-y-1 md:group-hover:shadow-lg md:group-hover:shadow-gray-200/50 p-4 -m-4 rounded-lg text-center lg:text-left">
-                <div className="mb-4 flex justify-center lg:justify-start">
-                  <Image
-                    src="/optimized/thumbnails/pnmlr.webp"
-                    alt="PNMLR: Personalized Route Recommendation with GATs"
-                    width={300}
-                    height={300}
-                    className="w-3/4 md:w-4/5 lg:w-full h-auto transition-transform duration-300 ease-out md:group-hover:scale-105"
-                  />
-                </div>
-                <h3 className="text-xl md:text-2xl font-normal mb-2 transition-colors duration-300 md:group-hover:text-red-700">
-                  PNMLR: Personalized Route Recommendation with GATs
-                </h3>
-              
               </div>
             </Link>
           </div>

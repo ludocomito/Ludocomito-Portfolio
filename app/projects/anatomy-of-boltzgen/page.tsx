@@ -3,6 +3,15 @@ import katex from "katex"
 import { BoltzgenFragmentResizer } from "@/components/boltzgen-fragment-resizer"
 import { DistillArticle } from "@/components/distill-article"
 import { boltzgenArticleSource } from "./article-source"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "anatomy-of-boltzgen",
+  title: "Anatomy of BoltzGen",
+  description: "A comprehensive exploration of BoltzGen's architecture: from molecular representations to diffusion-based generation of protein binders.",
+  image: "/og/boltzgen.jpg",
+  imageAlt: "Watercolor illustration of a folded protein structure",
+})
 
 export const dynamic = "force-static"
 
@@ -51,7 +60,7 @@ export default function AnatomyOfBoltzgenProject() {
       subtitle="A comprehensive exploration of BoltzGen's architecture: from molecular representations to diffusion-based generation of protein binders."
       hero={{
         src: "/optimized/thumbnails/boltzgen.webp",
-        alt: "Protein structure render on a dark background",
+        alt: "Watercolor illustration of a folded protein structure",
         width: 1100,
         height: 595,
       }}

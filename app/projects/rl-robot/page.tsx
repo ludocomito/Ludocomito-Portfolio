@@ -1,4 +1,13 @@
 import { ArticleFigure, ArticleVideo, DistillArticle } from "@/components/distill-article"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "rl-robot",
+  title: "Deep RL for Differential Drive Robot",
+  description: "A from-scratch Arduino and Raspberry Pi robot controlled by a PPO policy for target reaching and obstacle avoidance.",
+  image: "/og/rl-robot.jpg",
+  imageAlt: "Watercolor illustration for the reinforcement learning robot project",
+})
 
 const toc = [
   { id: "robot-in-action", title: "Robot in action" },

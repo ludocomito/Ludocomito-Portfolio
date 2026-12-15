@@ -5,7 +5,7 @@ import SiteFooter from "@/components/SiteFooter"
 
 // X's media CDN returns 403 when a foreign Referer is sent, so this page sends none.
 export const metadata: Metadata = {
-  title: "Portfolio · Ludovico Comito",
+  title: "Portfolio",
   referrer: "no-referrer",
 }
 

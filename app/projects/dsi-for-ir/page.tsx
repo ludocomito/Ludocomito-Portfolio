@@ -1,6 +1,15 @@
 import Latex from "react-latex-next"
 
 import { DistillArticle } from "@/components/distill-article"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "dsi-for-ir",
+  title: "Differentiable Search Index For Information Retrieval",
+  description: "An exploration of encoder-decoder architectures for mapping natural language queries directly to document identifiers.",
+  image: "/og/dsi.jpg",
+  imageAlt: "Watercolor illustration for the differentiable search index project",
+})
 
 const toc = [
   { id: "introduction", title: "Introduction" },

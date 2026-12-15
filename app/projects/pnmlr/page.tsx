@@ -1,6 +1,15 @@
 import Latex from "react-latex-next"
 
 import { ArticleFigure, DistillArticle } from "@/components/distill-article"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "pnmlr",
+  title: "PNMLR: Enhancing Route Recommendations With Personalized Preferences Using Graph Attention Networks",
+  description: "A personalized route recommendation model that combines Neuro-MLR with user, time, and transport-mode preferences through Graph Attention Networks.",
+  image: "/og/pnmlr.jpg",
+  imageAlt: "Watercolor illustration for the PNMLR route recommendation project",
+})
 
 const toc = [
   { id: "methodology", title: "Methodology" },

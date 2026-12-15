@@ -17,6 +17,15 @@ import {
 } from "./charts"
 import { LayerReadoutFigure } from "./layer-readout"
 import { TransformsFigure } from "./transforms"
+import { postMetadata } from "@/lib/seo"
+
+export const metadata = postMetadata({
+  slug: "platonic-self-refinement",
+  title: "Platonic Self-Refinement",
+  description: "What do in-context learning and a rotation have in common?",
+  image: "/og/platonic-self-refinement.jpg",
+  imageAlt: "Watercolor illustration of two lightbulb characters facing each other, one glowing and tangled in wire, the other dim and calm",
+})
 
 const toc = [
   { id: "introduction", title: "Background" },
