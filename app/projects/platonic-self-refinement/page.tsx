@@ -48,6 +48,13 @@ export default function PlatonicSelfRefinement() {
         width: 1024,
         height: 1024,
       }}
+      links={[
+        {
+          href: "https://github.com/ludocomito/platonic-self-refinement",
+          label: "GitHub",
+          kind: "github",
+        },
+      ]}
       toc={toc}
     >
       <p>
